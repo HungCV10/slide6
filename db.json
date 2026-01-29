@@ -1,0 +1,8 @@
+{
+    "product": [
+        {"id": "1", "name": "Cam", "price": 8998},
+        {"id": "2", "name": "Táo", "price": 6358},
+        {"id": "3", "name": "Lê", "price": 2535},
+        {"id": "4", "name": "Dưa", "price": 8951}
+    ]
+}
