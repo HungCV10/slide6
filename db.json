@@ -1,8 +1,34 @@
 {
-    "product": [
-        {"id": "1", "name": "Cam", "price": 8998},
-        {"id": "2", "name": "Táo", "price": 6358},
-        {"id": "3", "name": "Lê", "price": 2535},
-        {"id": "4", "name": "Dưa", "price": 8951}
-    ]
+  "product": [
+    {
+      "id": "1",
+      "name": "Cam",
+      "price": 8998
+    },
+    {
+      "id": "2",
+      "name": "Táo",
+      "price": 6358
+    },
+    {
+      "id": "3",
+      "name": "Lê",
+      "price": 2535
+    },
+    {
+      "id": "4",
+      "name": "Dưa",
+      "price": 8951
+    },
+    {
+      "name": "2323",
+      "price": 2323,
+      "id": "ZG3au_S"
+    },
+    {
+      "name": "hung",
+      "price": 234,
+      "id": "4uJrwzw"
+    }
+  ]
 }
